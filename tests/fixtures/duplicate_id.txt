@@ -1,0 +1,6 @@
+✘ [ERROR
+    ] No translation found for "1111111111111111111" ("First occurrence text.").
+
+
+✘ [ERROR
+    ] No translation found for "1111111111111111111" ("Second occurrence text.").

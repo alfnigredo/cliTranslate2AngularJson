@@ -1,0 +1,2 @@
+✘ [ERROR
+    ] No translation found for "2934752752934188277" ("Asegúrate de estar en la sección de {$START_TAG_STRONG}Live credentials{$CLOSE_TAG_STRONG}.").

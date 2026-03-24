@@ -1,0 +1,2 @@
+✘ [ERROR
+    ] No translation found for "9999999999999999999" ("Some translation text.").

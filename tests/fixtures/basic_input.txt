@@ -1,0 +1,6 @@
+✘ [ERROR
+    ] No translation found for "2934752752934188277" ("Asegúrate de estar en la sección de la plataforma.").
+
+
+✘ [ERROR
+    ] No translation found for "3698279973746095787" ("Copia el ID y pégalo en el campo correspondiente.").

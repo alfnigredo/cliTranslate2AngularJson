@@ -1,0 +1,3 @@
+Build at: 2026-03-24T00:00:00.000Z - Hash: abc123
+chunk {main} main.js (main) 123 kB [initial] [rendered]
+Date: 2026-03-24T00:00:00.000Z
